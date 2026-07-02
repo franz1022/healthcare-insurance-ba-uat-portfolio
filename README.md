@@ -26,10 +26,10 @@ Business Request
 | Project foundation and privacy controls | Complete | 100% |
 | Case 01 — Member Healthcare Service Journey | Near complete | 90% |
 | Case 02 — Order Management Regression Testing | Near complete | 90% |
-| Case 03 — Operations Data Validation | Core validation complete | 80% |
-| Python validation automation | Core engine complete | 85% |
-| Streamlit dashboard | Planned next | 30% |
-| Final GitHub polish and release | Early stage | 10% |
+| Case 03 — Operations Data Validation | Near complete | 85% |
+| Python validation automation | Core engine complete | 90% |
+| Streamlit dashboard | Core dashboard complete | 85% |
+| Final GitHub polish and release | In progress | 20% |
 
 **Estimated overall portfolio completion: 72%**
 
@@ -242,3 +242,61 @@ See [privacy statement](docs/privacy_statement.md).
 - [ ] Final QA
 - [ ] GitHub publishing
 - [ ] Release notes
+
+## Interactive Streamlit Dashboard
+
+Case 03 includes an interactive Streamlit application that reads the
+Python-generated validation report and turns it into a filterable review
+workspace.
+
+### Dashboard Features
+
+- KPI overview for payment records, pass rate and exception volume
+- Payment validation filters by insurer and validation status
+- Exception filters by severity and exception type
+- Insurer-level payment reconciliation summary
+- Account-verification outcome review
+- OCR and master-field comparison review
+- CSV export of filtered records
+- Optional upload of another compatible validation report
+
+### Run Locally
+
+```powershell
+.\\.venv\\Scripts\\python.exe -m pip install -r dashboard\\requirements.txt
+.\\.venv\\Scripts\\python.exe -m scripts.check_case03_dashboard
+.\\.venv\\Scripts\\python.exe -m streamlit run dashboard\\app.py
+```
+
+Open:
+
+```text
+http://localhost:8501
+```
+
+### Dashboard Files
+
+- [Streamlit application](dashboard/app.py)
+- [Dashboard data loader](dashboard/data_loader.py)
+- [Dashboard documentation](dashboard/README.md)
+- [Dashboard requirements](dashboard/requirements.txt)
+- [Dashboard data-source checker](scripts/check_case03_dashboard.py)
+- [Dashboard automated tests](tests/test_case03_dashboard.py)
+
+### Verified Dashboard Metrics
+
+| Metric | Result |
+|---|---:|
+| Payment records | 60 |
+| OK records | 46 |
+| Need Check records | 14 |
+| Pass rate | 76.7% |
+| Exception items | 18 |
+| High / Critical exceptions | 14 |
+| Net fee difference | 150.00 |
+| Account mismatches | 0 |
+| Master-field issues | 3 |
+| Case 03 automated tests | 9 passed |
+
+A final GitHub-ready dashboard screenshot will be stored in
+`docs/images/case03_dashboard_overview.png`.
