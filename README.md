@@ -26,12 +26,12 @@ Business Request
 | Project foundation and privacy controls | Complete | 100% |
 | Case 01 — Member Healthcare Service Journey | Near complete | 90% |
 | Case 02 — Order Management Regression Testing | Near complete | 90% |
-| Case 03 — Operations Data Validation | Planned | 10% |
-| Python validation automation | Not started | 0% |
-| Streamlit dashboard | Not started | 0% |
-| Final GitHub polish and release | Not started | 0% |
+| Case 03 — Operations Data Validation | Core validation complete | 80% |
+| Python validation automation | Core engine complete | 85% |
+| Streamlit dashboard | Planned next | 30% |
+| Final GitHub polish and release | Early stage | 10% |
 
-**Estimated overall portfolio completion: 52%**
+**Estimated overall portfolio completion: 72%**
 
 # Case Studies
 
@@ -119,18 +119,77 @@ Previous-Year Unpaid Order
 
 ## Case 03 — Operations Data Validation
 
-Planned validation areas:
+This case study demonstrates a reproducible Python and Excel validation workflow for synthetic healthcare operations data.
 
-- Missing and duplicate records
-- Account and registration outcomes
-- Clinic, doctor and insurer reference matching
-- Agreed-fee mismatches
-- Payment-to-clinic mismatches
-- GM and non-GM business rules
-- Voucher and record-reference consistency
-- Master-field and source-field comparison
+### Validation Workflow
 
-[Open Case 03 overview](case_studies/case_03_operations_validation/overview.md)
+![Case 03 Operations Validation Workflow](diagrams/case03_operations_validation_workflow.png)
+
+[Open SVG version](diagrams/case03_operations_validation_workflow.svg)
+
+### End-to-End Logic
+
+```text
+Synthetic Source Data
+→ Detect Header Rows
+→ Standardise Text, Dates and Numbers
+→ Build Fee, Clinic and Doctor Lookups
+→ Apply Payment, Account and Master-Field Rules
+→ Classify Records as OK or Need Check
+→ Generate Exception Detail
+→ Export Excel Reports and Dashboard
+```
+
+### Phase 4 — Case 03
+- [x] Synthetic data model
+- [x] Synthetic input workbooks
+- [x] Validation-rule catalogue
+- [x] Python validation engine
+- [x] Multi-sheet Excel reports
+- [x] Workflow diagram
+- [x] Automated unit tests
+- [ ] Interactive Streamlit dashboard
+- [ ] Final screenshots and presentation polish
+
+### Synthetic Validation Result
+
+| Metric | Result |
+|---|---:|
+| Payment records | 60 |
+| OK records | 46 |
+| Need Check records | 14 |
+| Record pass rate | 76.7% |
+| Exception items | 18 |
+| Account-rule mismatches | 0 |
+| Master-field mismatch or missing | 3 |
+| Automated tests passed | 5 |
+
+### Validation Coverage
+
+- Duplicate record and voucher detection
+- Clinic, doctor and insurer master-data matching
+- Doctor-to-clinic relationship checking
+- Agreed-fee comparison
+- Payment-to-clinic reconciliation
+- GM and non-GM rule validation
+- Service-date and transaction-date checking
+- Email and account-status validation
+- Account outcome classification
+- OCR and master-field normalisation
+- Exception severity and review action
+- Multi-sheet Excel reporting
+
+### Skills Demonstrated
+
+- Data-quality rule design
+- Python and Pandas automation
+- Excel report generation
+- Master-data reconciliation
+- Financial and agreed-fee validation
+- Business-rule traceability
+- Exception classification
+- Automated unit testing
+- Reproducible reporting
 
 ## Technology Stack
 

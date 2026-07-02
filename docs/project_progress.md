@@ -2,17 +2,17 @@
 
 ## Overall Completion
 
-**Estimated completion: 52%**
+**Estimated completion: 72%**
 
 | Phase | Progress | Current State |
 |---|---:|---|
 | Foundation | 100% | Complete |
 | Case 01 | 90% | Core BA and UAT deliverables complete |
 | Case 02 | 90% | Core regression deliverables complete |
-| Case 03 | 10% | Initial overview only |
-| Automation | 0% | Not started |
-| Dashboard | 0% | Not started |
-| Final release | 0% | Not started |
+| Case 03 | 80% | Core validation workflow complete |
+| Automation | 85% | Core engine complete |
+| Dashboard | 30% | Planned next |
+| Final release | 10% | Early stage |
 
 ## Completed
 
@@ -33,6 +33,21 @@
 - Workflow diagram and reproducible script
 - UAT workbook and release recommendation
 
+### Case 03
+
+- Synthetic data model and data dictionary
+- Formatted and Python-generated input workbooks
+- Payment and master-data validation rules
+- Account-verification business rules
+- OCR and master-field comparison
+- Python validation engine
+- 60 payment-record results
+- 18 exception-detail items
+- Insurer-level payment summary
+- Formatted Excel dashboard
+- Reproducible workflow diagram
+- Five passing unit tests
+
 ## Next Immediate Task
 
-Begin Case 03 — Operations Data Validation with synthetic payment, agreed-fee and master-data datasets.
+Build the Streamlit dashboard for Case 03 and connect it to the Python-generated validation report.
