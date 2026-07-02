@@ -298,5 +298,16 @@ http://localhost:8501
 | Master-field issues | 3 |
 | Case 03 automated tests | 9 passed |
 
-A final GitHub-ready dashboard screenshot will be stored in
-`docs/images/case03_dashboard_overview.png`.
+### Dashboard Screenshots
+
+#### Validation Overview
+
+![Case 03 Dashboard Overview](docs/images/case03_dashboard_overview.png)
+
+#### Payment Validation
+
+![Case 03 Payment Validation](docs/images/case03_payment_validation.png)
+
+#### Exception Detail
+
+![Case 03 Exception Detail](docs/images/case03_exception_detail.png)
